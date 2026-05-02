@@ -1,0 +1,6 @@
+Vendor: Acme SA
+Date: 2026-04-15
+Currency: EUR
+Item: Consulting sprint | Qty: 3 | Unit: 1000.00 | Total: 3000.00
+Item: Deployment support | Qty: 2 | Unit: 600.00 | Total: 1200.00
+Amount: 4200.00
